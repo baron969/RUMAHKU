@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasil Estimasi — RUMAHKU</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-rumah-gadang.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="detail.css">
+  <link rel="stylesheet" href="hasil.css">
+  <script defer src="hasil.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="RUMAHKU, halaman awal">
+          <img class="brand-symbol" src="assets/logo-rumah-gadang.svg" alt="" width="48" height="36">
+          <span>Rumahku</span>
+        </a><div class="header-right"><a class="header-about" href="tentang.html">Tentang RUMAHKU</a><span class="header-step">LANGKAH 03 / 03</span></div></header>
+  <main class="results">
+    <a class="back-link" href="detail.html">← Ubah detail rumah</a>
+    <h1>Hasil <span>estimasi.</span></h1>
+    <p id="status" role="status">Menghitung harga penawaran…</p>
+    <div id="report" class="report" hidden>
+      <section aria-label="Perhitungan harga">
+        <div class="price-card">
+          <span class="estimate-badge">ESTIMASI AWAL · BUKAN APPRAISAL RESMI</span>
+          <h2>Perkiraan harga penawaran</h2>
+          <strong id="price"></strong>
+          <div id="interval"><h3>Kisaran berdasarkan galat validasi</h3><p id="range"></p></div>
+          <p id="note"></p>
+        </div>
+        <section id="budget-panel" hidden><h2>Anggaran Anda</h2><p id="comparison"></p></section>
+        <section id="local-panel" hidden><h2>Pembanding kecamatan</h2><p id="local"></p></section>
+        <section><h2>Bandingkan dua rumah</h2>
+          <div id="alternatives"></div>
+          <button class="confirm-button comparison-action" type="button" id="compare-home">Pilih rumah kedua</button>
+          <div class="result-actions"><button type="button" id="clear-comparison" hidden>Hapus pembanding</button>
+          <button type="button" class="secondary-button" id="print-result">Cetak hasil</button>
+          <button type="button" class="secondary-button" id="new-estimate">Mulai estimasi baru</button></div>
+        </section>
+        <p id="method"></p>
+      </section>
+      <aside class="location-summary">
+        <span class="eyebrow">RUMAH PILIHAN ANDA</span>
+        <h2 id="place"></h2><p id="region"></p>
+        <dl id="specs"></dl>
+        <a href="detail.html">Ubah detail rumah →</a>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Informasi tentang RUMAHKU, data, metode, dan batasan estimasi harga rumah di Kota Padang.">
+  <title>Tentang RUMAHKU</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo-rumah-gadang.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hasil.css">
+</head>
+<body class="about-page">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="RUMAHKU, halaman awal">
+        <img class="brand-symbol" src="assets/logo-rumah-gadang.svg" alt="" width="48" height="36">
+        <span>Rumahku</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="nav-link nav-primary" href="index.html">Mulai estimasi <span aria-hidden="true">→</span></a>
+      </nav>
+    </header>
+
+    <main class="about-content">
+      <h1>Tentang <span>RUMAHKU.</span></h1>
+      <p class="about-lead">RUMAHKU membantu Anda memperkirakan harga penawaran rumah di Kota Padang berdasarkan lokasi dan karakteristik rumah.</p>
+
+      <div class="about-stats" aria-label="Ringkasan RUMAHKU">
+        <div><strong>233</strong><span>iklan rumah</span></div>
+        <div><strong>10</strong><span>kecamatan</span></div>
+        <div><strong>OLS</strong><span>metode model</span></div>
+      </div>
+
+      <div class="about-grid">
+        <section>
+          <span class="section-index">01 / DATA</span>
+          <h2>Dari mana datanya?</h2>
+          <p>Prototipe menggunakan 233 iklan rumah di Kota Padang. Dataset mencatat portal, tautan iklan, spesifikasi rumah, kecamatan, dan harga yang diminta penjual. Batas administrasi pada peta bersumber dari BIG.</p>
+        </section>
+        <section>
+          <span class="section-index">02 / METODE</span>
+          <h2>Apa yang dihitung?</h2>
+          <p>Model regresi linear berganda mempelajari hubungan antara log harga penawaran, lokasi, luas tanah, luas bangunan, kamar tidur, kamar mandi, lantai, garasi, dan carport.</p>
+        </section>
+        <section>
+          <span class="section-index">03 / HASIL</span>
+          <h2>Bagaimana membaca hasil?</h2>
+          <p>Hasil menampilkan prediksi, kisaran historis, median harga kecamatan, dan perbandingan dengan anggaran. Kisaran bukan jaminan harga transaksi.</p>
+        </section>
+        <section>
+          <span class="section-index">04 / BATASAN</span>
+          <h2>Hal yang perlu diketahui</h2>
+          <p>RUMAHKU adalah prototipe akademik. Harga transaksi akhir dapat berbeda. Dataset terbatas dan model memiliki ketidakpastian lebih tinggi pada rumah dengan harga besar atau karakteristik yang jarang ditemukan.</p>
+        </section>
+      </div>
+
+    </main>
+
+    <footer><span>© 2026 RUMAHKU · Politeknik Negeri Padang</span><span>Prototipe akademik · Bukan appraisal resmi</span></footer>
+  </div>
+</body>
+</html>

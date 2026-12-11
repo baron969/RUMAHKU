@@ -1,0 +1,79 @@
+[
+  {
+    "nama": "Kampus PNP · Limau Manis",
+    "latitude": -0.913811,
+    "longitude": 100.466278,
+    "ikon": "pnp",
+    "sumber": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/005009"
+  },
+  {
+    "nama": "Kampus UNP · Air Tawar",
+    "latitude": -0.897455,
+    "longitude": 100.350767,
+    "ikon": "unp",
+    "sumber": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/001032"
+  },
+  {
+    "nama": "Masjid Raya Syekh Ahmad Khatib Al Minangkabawi",
+    "latitude": -0.924317,
+    "longitude": 100.362467,
+    "ikon": "masjid-raya",
+    "sumber": "https://dkm.or.id/dkm/22/masjid-raya-sumatera-barat-padang-utara-kota-padang"
+  },
+  {
+    "nama": "Kantor Gubernur Sumatera Barat",
+    "latitude": -0.937633,
+    "longitude": 100.360462,
+    "ikon": "kantor-gubernur",
+    "sumber": "https://id.wikipedia.org/wiki/Kantor_Gubernur_Sumatera_Barat"
+  },
+  {
+    "nama": "Jembatan Siti Nurbaya",
+    "latitude": -0.965456,
+    "longitude": 100.359094,
+    "ikon": "siti-nurbaya",
+    "sumber": "https://www.wikidata.org/wiki/Q19745946"
+  },
+  {
+    "nama": "Basko City Mall · By Pass, Kalumbuk",
+    "latitude": -0.916161,
+    "longitude": 100.397931,
+    "ikon": "basko-city",
+    "sumber": "https://www.wikidata.org/wiki/Q137217053"
+  },
+  {
+    "nama": "Pasar Raya Padang",
+    "latitude": -0.94956,
+    "longitude": 100.36024,
+    "ikon": "pasar-raya",
+    "sumber": "https://www.openstreetmap.org/node/1388976651"
+  },
+  {
+    "nama": "Kampus UBH · Proklamator I, Ulak Karang",
+    "latitude": -0.9065703,
+    "longitude": 100.3427543,
+    "ikon": "ubh",
+    "sumber": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/101001"
+  },
+  {
+    "nama": "Kampus Universitas Baiturrahmah · Aie Pacah",
+    "latitude": -0.871021,
+    "longitude": 100.382856,
+    "ikon": "baiturrahmah",
+    "sumber": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/101009"
+  },
+  {
+    "nama": "Stasiun Padang · Simpang Haru",
+    "latitude": -0.941805,
+    "longitude": 100.373696,
+    "ikon": "stasiun-padang",
+    "sumber": "https://en.wikipedia.org/wiki/Padang_railway_station"
+  },
+  {
+    "nama": "GOR Haji Agus Salim · Stadion",
+    "latitude": -0.929444,
+    "longitude": 100.358333,
+    "ikon": "gor",
+    "sumber": "https://www.wikidata.org/wiki/Q108899646"
+  }
+]

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="84" viewBox="0 0 80 60" role="img" aria-labelledby="title">
+  <title id="title">Rumah Gadang Rumahku</title>
+  <g fill="#214d3a">
+    <path d="M3 6 Q17 25 25 11 Q29 22 40 3 Q51 22 55 11 Q63 25 77 6
+             Q72 21 76 31 Q60 29 40 30 Q20 29 4 31 Q8 21 3 6Z"/>
+    <path d="M10 34 Q40 31 70 34 L66 49 H62 V55 H58 V49 H45 V55 H35 V49 H22 V55 H18 V49 H14Z"/>
+  </g>
+  <g fill="#e6bc73">
+    <path d="M18 37 H25 V44 H18Z M29 37 H34 V44 H29Z M46 37 H51 V44 H46Z M55 37 H62 V44 H55Z"/>
+    <path d="M37 48 V39 L40 35 L43 39 V48Z"/>
+  </g>
+</svg>

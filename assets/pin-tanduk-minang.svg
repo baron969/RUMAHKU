@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96"
+     viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Pin tanduk kerbau RUMAHKU</title>
+  <desc id="desc">Sepasang tanduk hijau tua melengkung ke atas, dengan aksen emas dan ujung pin di bawah.</desc>
+  <path fill="#214D3A" stroke="#FFFCF2" stroke-width="2.4" stroke-linejoin="round"
+        d="M32 61
+           C29 55 22 50 20 44
+           Q19 41 19 37
+           C8 33 2 23 3 7
+           Q3 4 5 8
+           C9 19 17 24 25 24
+           Q32 20 39 24
+           C47 24 55 19 59 8
+           Q61 4 61 7
+           C62 23 56 33 45 37
+           Q45 41 44 44
+           C42 50 35 55 32 61Z"/>
+  <g fill="#E6BC73">
+    <path d="M7 16 Q13 27 25 28 Q22 31 18 29 Q10 25 7 16Z"/>
+    <path d="M57 16 Q51 27 39 28 Q42 31 46 29 Q54 25 57 16Z"/>
+  </g>
+  <circle cx="32" cy="37" r="5" fill="#FFFCF2"/>
+</svg>

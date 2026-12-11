@@ -1,0 +1,107 @@
+{
+  "model": "MLR_Area_Raw",
+  "model_sha256": "2873f4ba4b23410196dc196261a65b42f433ee08a89a39d5f04ed69b07fe69ea",
+  "records": 105,
+  "features": [
+    "LT (m2)",
+    "LB (m2)"
+  ],
+  "intercept": -1012538103.0502725,
+  "coefficients": [
+    5887108.460347974,
+    6540521.979258758
+  ],
+  "limits": {
+    "LT (m2)": {
+      "min": 60.0,
+      "max": 1862.0
+    },
+    "LB (m2)": {
+      "min": 45.0,
+      "max": 2000.0
+    }
+  },
+  "interval": {
+    "confidence": 0.95,
+    "residual_std": 1815636083.1362815,
+    "t_critical": 1.9834952585628791,
+    "xtx_inverse": [
+      [
+        0.022186277620869804,
+        -2.7505572807608713e-05,
+        -1.9173818510698114e-05
+      ],
+      [
+        -2.750557280760532e-05,
+        2.949949573187546e-07,
+        -2.6007584607251285e-07
+      ],
+      [
+        -1.9173818510704375e-05,
+        -2.6007584607250226e-07,
+        4.160235170199755e-07
+      ]
+    ]
+  },
+  "metrics": {
+    "cv_mae": 1130974927.4963028,
+    "holdout_mae": 902268459.9326724
+  },
+  "districts": [
+    {
+      "name": "Bungus Teluk Kabung",
+      "count": 1,
+      "median": 1300000000.0
+    },
+    {
+      "name": "Koto Tangah",
+      "count": 18,
+      "median": 735000000.0
+    },
+    {
+      "name": "Kuranji",
+      "count": 9,
+      "median": 1200000000.0
+    },
+    {
+      "name": "Lubuk Begalung",
+      "count": 12,
+      "median": 1275000000.0
+    },
+    {
+      "name": "Lubuk Kilangan",
+      "count": 5,
+      "median": 1100000000.0
+    },
+    {
+      "name": "Nanggalo",
+      "count": 6,
+      "median": 1285000000.0
+    },
+    {
+      "name": "Padang Barat",
+      "count": 8,
+      "median": 3050000000.0
+    },
+    {
+      "name": "Padang Selatan",
+      "count": 14,
+      "median": 2500000000.0
+    },
+    {
+      "name": "Padang Timur",
+      "count": 11,
+      "median": 1780000000.0
+    },
+    {
+      "name": "Padang Utara",
+      "count": 15,
+      "median": 1550000000.0
+    },
+    {
+      "name": "Pauh",
+      "count": 6,
+      "median": 775000000.0
+    }
+  ]
+}

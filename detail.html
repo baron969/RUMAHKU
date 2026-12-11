@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Rumah — RUMAHKU</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-rumah-gadang.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="detail.css">
+  <script defer src="detail.js"></script>
+</head>
+<body class="detail-page">
+  <header class="site-header"><a class="brand" href="index.html" aria-label="RUMAHKU, halaman awal">
+          <img class="brand-symbol" src="assets/logo-rumah-gadang.svg" alt="" width="48" height="36">
+          <span>Rumahku</span>
+        </a><div class="header-right"><a class="header-about" href="tentang.html">Tentang RUMAHKU</a><span class="header-step">LANGKAH 02 / 03</span></div></header>
+  <main class="detail-layout">
+    <section>
+      <a class="back-link" href="index.html">← Kembali ke peta</a>
+      <h1>Detail <span>rumah.</span></h1>
+      <p>Isi ukuran dan spesifikasi rumah untuk memperkirakan harga penawarannya.</p>
+      <form id="details">
+        <h2>Ukuran rumah <small>(wajib)</small></h2>
+        <div class="areas">
+          <label>Luas tanah <span class="value-field"><input id="land" type="number" step="any" required placeholder="150" aria-describedby="land-help"><b>m²</b></span><small id="land-help"></small></label>
+          <label>Luas bangunan <span class="value-field"><input id="building" type="number" step="any" required placeholder="90" aria-describedby="building-help"><b>m²</b></span><small id="building-help"></small></label>
+        </div>
+        <fieldset class="specs">
+          <legend>Ruangan <small>(opsional)</small></legend>
+          <div class="areas">
+            <label>Kamar tidur <span class="value-field"><input id="bedrooms" type="number" min="0" step="1"><b>ruang</b></span></label>
+            <label>Kamar mandi <span class="value-field"><input id="bathrooms" type="number" min="0" step="1"><b>ruang</b></span></label>
+            <label>Jumlah lantai <span class="value-field"><input id="floors" type="number" min="1" step="1"><b>lantai</b></span></label>
+          </div></fieldset>
+        <fieldset class="specs"><legend>Parkir <small>(opsional)</small></legend><div class="areas">
+            <label>Kapasitas garasi <span class="value-field"><input id="garage" type="number" min="0" step="1"><b>mobil</b></span></label>
+            <label>Kapasitas carport <span class="value-field"><input id="carport" type="number" min="0" step="1"><b>mobil</b></span></label>
+          </div>
+          <small>Isi 0 jika tidak ada. Kosongkan jika belum tahu.</small>
+        </fieldset>
+
+        <label>Anggaran <small>(opsional)</small><span class="value-field"><b>Rp</b><input id="budget" type="number" min="0" step="1" placeholder="1000000000" aria-describedby="budget-help"></span></label>
+        <small id="budget-help">Untuk membandingkan dana Anda dengan estimasi harga.</small>
+        <button class="confirm-button" id="save" disabled>Lihat estimasi harga →</button>
+        <p id="feedback" role="status"></p>
+      </form>
+    </section>
+    <aside class="location-summary">
+      <span class="eyebrow">LOKASI TERPILIH</span>
+      <h2 id="place"></h2><p id="region"></p><p id="coords"></p>
+      <a href="index.html">Ubah titik di peta →</a>
+    </aside>
+  </main>
+</body>
+</html>
